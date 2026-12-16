@@ -5,8 +5,13 @@ on:
    branches:
      - main
 
+permissions:
+  contents: read
+
 jobs:
   publish:
+    permissions:
+      contents: write # push to gh-pages
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
